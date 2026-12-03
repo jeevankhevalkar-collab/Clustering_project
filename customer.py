@@ -12,7 +12,7 @@ from sklearn.preprocessing import StandardScaler
 # 1. LOAD DATA
 
 data = pd.read_csv(
-    r"D:\tops\python env\ML\data\OnlineRetail.csv",
+    "OnlineRetail.csv",
     encoding='ISO-8859-1'
 )
 
